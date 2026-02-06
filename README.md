@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me: Mayur Mane Patil
 I'm Currently working at Musing Quills as Full Stack And  Data Science,<br>BTech Computer Science Engg. (Data Science).<br>I'm looking to collaborate on  Full Stack And  Data Science Project.<br>I'm currently learning AI and Machine Learning.<br>Ask me about Web Development and Data Analyst, 
 
 
